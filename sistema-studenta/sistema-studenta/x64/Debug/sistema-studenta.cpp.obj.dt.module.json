@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "sistema-studenta\\x64\\Debug\\sistema-studenta.obj",
+            "outputs": [
+                "sistema-studenta\\x64\\Debug\\sistema-studenta.cpp.obj.dt.module.json",
+                "sistema-studenta\\x64\\Debug\\sistema-studenta.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
