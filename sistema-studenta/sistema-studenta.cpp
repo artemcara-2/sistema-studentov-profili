@@ -4,7 +4,12 @@
 struct Student {
     std::string login;
     std::string pasword;
-    int otenca = 10;
+    int otenca ;
+};
+Student stident[3]{
+    {"artem", "artem", 10},
+    {"matvei", "matvei", 9},
+    {"ciril", "ciril", 10}
 };
 
 int main() {
